@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#0c0908" />
+    <meta name="robots" content="noindex, nofollow, nosnippet, noimageindex" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="description" content="Tap to open." />
+    <meta property="og:title" content="For you" />
+    <meta property="og:description" content="Tap to open." />
+    <title>For you</title>
+    <style>
+      html,
+      body {
+        background: #0c0908;
+        margin: 0;
+      }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="./assets/index-BoYZ8N_B.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DGAYHRzB.css">
+  </head>
+  <body>
+    <div id="scene-container"></div>
+
+    <div id="caption-bar">
+      <p id="caption-text">It is hugging weather.</p>
+    </div>
+
+    <div id="corner-controls">
+      <button
+        id="btn-sound"
+        type="button"
+        aria-label="Toggle fireplace sound"
+        aria-pressed="false"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M11 5L6 9H3v6h3l5 4V5z" />
+          <path class="sound-wave" d="M15.5 8.5a5 5 0 0 1 0 7" />
+          <path class="sound-wave" d="M18.2 6a8.5 8.5 0 0 1 0 12" />
+          <line class="sound-slash" x1="3" y1="3" x2="21" y2="21" />
+        </svg>
+      </button>
+    </div>
+
+    <div
+      id="opening-veil"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Card cover"
+    >
+      <div class="veil-card">
+        <p class="veil-kicker">For Petya</p>
+        <h1 class="veil-title">The Hugging</h1>
+        <button id="btn-enter" type="button">Tap to step inside</button>
+        <p class="veil-hint">Tilt or move to look closer</p>
+      </div>
+    </div>
+
+  </body>
+</html>
